@@ -7,8 +7,8 @@
 </head>
 <body>
     <!-- Задание 4
-    1) Создать элемент button, добавить в блок <div class="content"></div>
-    2) При клике на который в консоль выводится сколько раз пользователь нажал на донную кнопку  -->
+    1) Создать элемент button (Добавить текст кнопки "Отправить"), добавить в блок <div class="content"></div>
+    2) При клике на кнопку текст кнопки меняется на "Текст отправлен"  -->
 
     <div class="content"></div>
 
@@ -16,20 +16,20 @@
     // 1)
         const contentEl = document.querySelector('.content');
         const buttonEl = document.createElement('button');
-        buttonEl.textContent = 'Кнопка';
+        buttonEl.textContent = 'Отправить';
         contentEl.appendChild(buttonEl);
 
     // способ 1 
-        // let countClicks = 0;
-        // buttonEl.onclick = function() {
-        //     console.log(++countClicks);
-        // }
-
-    // способ 2 
         let countClicks = 0;
-        buttonEl.addEventListener('click', ev => {
-            console.log(++countClicks);
-        })
+        buttonEl.onclick = function() {
+            ++countClicks;
+        // Проверка нужна для того, чтобы каждый раз текст не перезаписывался(трата ресурсов)
+            if (countClicks === 1) {
+                buttonEl.textContent = 'Текст отправлен';
+            }
+        }
+
+    
     </script>
 </body>
 </html>
