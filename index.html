@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Задание 1
+    1) Получите ссылку на первый абзац из дива с id = block, выведите его в консоль
+        <div id = "block">
+            <p>1</p>
+            <p>2</p>
+        </div>
+    
+    2) Получите ссылку на первый абзац с классом www. И выведите в консоль
+        <p class = "www">text 1</p>
+        <p class = "www">text 2</p> -->
+    
+    <div id = "block">
+        <p>1</p>
+        <p>2</p>
+    </div>
+
+    <p class = "www">text 1</p>
+    <p class = "www">text 2</p>
+
+    <script>
+    // 1)
+        const p1Element = document.querySelector('#block p:first-child');
+        console.log(p1Element);
+    // 2)
+        const p1www = document.querySelector('.www:first-of-type');
+        console.log(p1www);
+    </script>
+</body>
+</html>
