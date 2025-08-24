@@ -6,26 +6,30 @@
     <title>Document</title>
 </head>
 <body>
-    <!-- Задание 2
-    1) Дан тег:
-        <div class="content"></div>;
-    2) Создайте новый элемент <p>
-    3) Добавьте в него текст "Новый текстовый элемент"
-    4) Добавьте созданный элемент внутри Тега div
-    5) Удалите добавленный узел  -->
+    <!-- Задание 4
+    1) Создать элемент button, добавить в блок <div class="content"></div>
+    2) При клике на который в консоль выводится сколько раз пользователь нажал на донную кнопку  -->
 
     <div class="content"></div>
 
     <script>
-    // 2)
+    // 1)
         const contentEl = document.querySelector('.content');
-        const textEl = document.createElement('p');
-    // 3)
-        textEl.textContent = 'Новый текстовый блок';
-    // 4)
-        contentEl.appendChild(textEl);
-    // 5)
-        contentEl.removeChild(textEl);
+        const buttonEl = document.createElement('button');
+        buttonEl.textContent = 'Кнопка';
+        contentEl.appendChild(buttonEl);
+
+    // способ 1 
+        // let countClicks = 0;
+        // buttonEl.onclick = function() {
+        //     console.log(++countClicks);
+        // }
+
+    // способ 2 
+        let countClicks = 0;
+        buttonEl.addEventListener('click', ev => {
+            console.log(++countClicks);
+        })
     </script>
 </body>
 </html>
