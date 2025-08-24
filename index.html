@@ -8,29 +8,24 @@
 <body>
     <!-- Задание 2
     1) Дан тег:
-        <a class="link" href="#">link text html</a>
-            a) Поменять текст внутри ссылки на "link text js"
-            b) Заменить href, на значение https://developer.mozilla.org/ru/
-    2) Дан тег:
-        <img class="photo" src="" alt="">
-            * Поменять с помощью js значение src на любое изображение из интернета  -->
+        <div class="content"></div>;
+    2) Создайте новый элемент <p>
+    3) Добавьте в него текст "Новый текстовый элемент"
+    4) Добавьте созданный элемент внутри Тега div
+    5) Удалите добавленный узел  -->
 
-    <a class="link" href="#">link text html</a>
-
-    <img class="photo" src="" alt="">
+    <div class="content"></div>
 
     <script>
-    // 1)
-    //      a)
-        const linkEl = document.querySelector('.link');
-        linkEl.textContent = 'link text js';
-        console.log(linkEl);
-    //      b)
-        linkEl.href = 'https://developer.mozilla.org/ru/';
-
     // 2)
-        const imgEl = document.querySelector('.photo');
-        imgEl.src = 'https://i.pinimg.com/originals/b2/dc/9c/b2dc9c2cee44e45672ad6e3994563ac2.jpg'
+        const contentEl = document.querySelector('.content');
+        const textEl = document.createElement('p');
+    // 3)
+        textEl.textContent = 'Новый текстовый блок';
+    // 4)
+        contentEl.appendChild(textEl);
+    // 5)
+        contentEl.removeChild(textEl);
     </script>
 </body>
 </html>
